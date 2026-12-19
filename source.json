@@ -9,11 +9,13 @@
       "subtitle": "Force apps to use the iPhone Duo layout",
       "localizedDescription": "Force iPhone Duo's application use latest SDK to adaptive and supports iPhone Duo, normally it just fall back to iPad UI. Source: https://github.com/34306/ForceDuoApp (GPL-3.0).",
       "version": "2.1",
-      "versionDate": "2026-12-13",
+      "versionDate": "2026-12-13T17:56:08Z",
       "downloadURL": "https://github.com/34306/ForceDuoApp/releases/download/2.1/ForceDuo-2.1-unsigned.ipa",
       "size": 534724,
-      "minOSVersion": "27.0"
+      "minOSVersion": "27.0",
+      "iconURL": "https://raw.githubusercontent.com/zohebrehman/feather-source/main/icon-forceduo.png"
     }
   ],
-  "news": []
+  "news": [],
+  "iconURL": "https://raw.githubusercontent.com/zohebrehman/feather-source/main/icon-forceduo.png"
 }
